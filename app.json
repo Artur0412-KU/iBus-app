@@ -1,15 +1,17 @@
 {
   "expo": {
-    "name": "my-expo-app",
-    "slug": "my-expo-app",
+    "name": "iBus-app",
+    "slug": "iBus-app",
     "version": "1.0.0",
 
     "web": {
+      "bundler": "metro",
       "favicon": "./assets/favicon.png"
     },
 
     "experiments": {
-      "tsconfigPaths": true
+      "tsconfigPaths": true,
+      "reactCompiler": true
     },
 
     "plugins": [

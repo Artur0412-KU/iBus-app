@@ -1,0 +1,261 @@
+{
+  "driver": {
+    "id": "drv-014",
+    "name": "Artur"
+  },
+  "assignments": [
+    {
+      "id": "asg-1038",
+      "type": "shuttle",
+      "client": "Northfield Manufacturing",
+      "bus": {
+        "plate": "ABC-123",
+        "bus": "Neoplan Cityliner",
+        "seats": 49
+      },
+      "start": {
+        "time": "2026-11-30T06:00:00+01:00",
+        "place": "Central Bus Station, Bay 4"
+      },
+      "end": {
+        "time": "2026-11-30T06:50:00+01:00",
+        "place": "Northfield Plant, Gate 2"
+      },
+      "passengers": 44,
+      "itinerary": [
+        {
+          "time": "06:00",
+          "stop": "Central Bus Station"
+        },
+        {
+          "time": "06:20",
+          "stop": "Market Square"
+        },
+        {
+          "time": "06:35",
+          "stop": "Riverside Park & Ride"
+        },
+        {
+          "time": "06:50",
+          "stop": "Northfield Plant"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-11-30T16:54:49.914Z"
+    },
+    {
+      "id": "asg-1039",
+      "type": "tourist-transfer",
+      "client": "Alpine Horizons Travel",
+      "bus": {
+        "plate": "M-HT 4021",
+        "bus": "Setra S 516 HD",
+        "seats": 55
+      },
+      "start": {
+        "time": "2026-11-30T09:30:00+01:00",
+        "place": "International Airport, Terminal 2"
+      },
+      "end": {
+        "time": "2026-11-30T11:15:00+01:00",
+        "place": "Grand Hotel Panorama"
+      },
+      "passengers": 51,
+      "itinerary": [
+        {
+          "time": "09:30",
+          "stop": "International Airport, Terminal 2"
+        },
+        {
+          "time": "11:15",
+          "stop": "Grand Hotel Panorama"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-11-30T16:54:43.530Z"
+    },
+    {
+      "id": "asg-1040",
+      "type": "tourist-transfer",
+      "client": "EuroVista Cultural Tours",
+      "bus": {
+        "plate": "B-EV 8810",
+        "bus": "Mercedes-Benz Tourismo",
+        "seats": 51
+      },
+      "start": {
+        "time": "2026-12-01T08:15:00+01:00",
+        "place": "Hotel Royal Plaza"
+      },
+      "end": {
+        "time": "2026-12-01T12:00:00+01:00",
+        "place": "Old Town Castle Courtyard"
+      },
+      "passengers": 47,
+      "itinerary": [
+        {
+          "time": "08:15",
+          "stop": "Hotel Royal Plaza"
+        },
+        {
+          "time": "09:00",
+          "stop": "Cathedral Viewpoint"
+        },
+        {
+          "time": "10:30",
+          "stop": "National Heritage Museum"
+        },
+        {
+          "time": "12:00",
+          "stop": "Old Town Castle Courtyard"
+        }
+      ],
+      "status": "completed",
+      "updatedAt": "2026-11-30T16:21:42.982Z"
+    },
+    {
+      "id": "asg-1041",
+      "type": "shuttle",
+      "client": "TechPark Campus",
+      "bus": {
+        "plate": "ABC-789",
+        "bus": "MAN Lion's Coach",
+        "seats": 45
+      },
+      "start": {
+        "time": "2026-12-01T17:15:00+01:00",
+        "place": "TechPark Building C"
+      },
+      "end": {
+        "time": "2026-12-01T18:05:00+01:00",
+        "place": "Main Railway Station"
+      },
+      "passengers": 38,
+      "itinerary": [
+        {
+          "time": "17:15",
+          "stop": "TechPark Building C"
+        },
+        {
+          "time": "17:40",
+          "stop": "Metro Hub North"
+        },
+        {
+          "time": "18:05",
+          "stop": "Main Railway Station"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-11-30T15:20:00+01:00"
+    },
+    {
+      "id": "asg-1042",
+      "type": "shuttle",
+      "client": "Northfield Manufacturing",
+      "bus": {
+        "plate": "ABC-123",
+        "bus": "Neoplan Cityliner",
+        "seats": 49
+      },
+      "start": {
+        "time": "2026-12-02T05:20:00+01:00",
+        "place": "Central Bus Station, Bay 4"
+      },
+      "end": {
+        "time": "2026-12-02T06:10:00+01:00",
+        "place": "Northfield Plant, Gate 2"
+      },
+      "passengers": 42,
+      "itinerary": [
+        {
+          "time": "05:20",
+          "stop": "Central Bus Station"
+        },
+        {
+          "time": "05:35",
+          "stop": "Market Square"
+        },
+        {
+          "time": "06:10",
+          "stop": "Northfield Plant"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "id": "asg-1043",
+      "type": "tourist-transfer",
+      "client": "Nordic Cruise Excursions",
+      "bus": {
+        "plate": "HH-NC 552",
+        "bus": "Volvo 9900",
+        "seats": 53
+      },
+      "start": {
+        "time": "2026-12-02T10:00:00+01:00",
+        "place": "Harbor Cruise Terminal, Pier 7"
+      },
+      "end": {
+        "time": "2026-12-02T14:30:00+01:00",
+        "place": "Harbor Cruise Terminal, Pier 7"
+      },
+      "passengers": 53,
+      "itinerary": [
+        {
+          "time": "10:00",
+          "stop": "Harbor Cruise Terminal, Pier 7"
+        },
+        {
+          "time": "10:45",
+          "stop": "Maritime Quarter"
+        },
+        {
+          "time": "12:15",
+          "stop": "Philharmonic Hall Plaza"
+        },
+        {
+          "time": "13:30",
+          "stop": "Botanical Gardens"
+        },
+        {
+          "time": "14:30",
+          "stop": "Harbor Cruise Terminal, Pier 7"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    },
+    {
+      "id": "asg-1044",
+      "type": "shuttle",
+      "client": "Green Valley Logistics",
+      "bus": {
+        "plate": "ABC-456",
+        "bus": "Irizar i6S",
+        "seats": 50
+      },
+      "start": {
+        "time": "2026-12-03T14:00:00+01:00",
+        "place": "East District Depot"
+      },
+      "end": {
+        "time": "2026-12-03T14:45:00+01:00",
+        "place": "Green Valley Distribution Center"
+      },
+      "passengers": 31,
+      "itinerary": [
+        {
+          "time": "14:00",
+          "stop": "East District Depot"
+        },
+        {
+          "time": "14:45",
+          "stop": "Green Valley Distribution Center"
+        }
+      ],
+      "status": "not_started",
+      "updatedAt": "2026-12-01T18:00:00+01:00"
+    }
+  ]
+}
