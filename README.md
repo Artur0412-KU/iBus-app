@@ -47,4 +47,4 @@ Make sure you have Node.js installed and either Xcode (for iOS Simulator), Andro
 4. **Map deep-linking on stops:** Make each stop in the itinerary tappable to open the address directly in Google Maps / Apple Maps.
 5. **Add unit & component tests:** Add Jest + React Native Testing Library coverage for the date math in `utils/calendar.ts`, login validation, and itinerary expansion.
 6. **Add a real-time map:** Show each bus's live location, route, and estimated arrival times, similar to the trip tracking experience in Uber.
-7. **Build an Uber- or Bolt-style experience for buses:** Let passengers find and book bus rides, track their bus, and receive trip updates, while drivers manage their assigned trips in the app.
+7. **Build an Uber- or Bolt-style experience for buses:** Let clients find and book bus rides, track their bus, and receive trip updates, while drivers manage their assigned trips in the app.
