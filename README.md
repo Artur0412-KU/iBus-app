@@ -33,7 +33,6 @@ Make sure you have Node.js installed and either Xcode (for iOS Simulator), Andro
 
 ## What I left out
 
-- **Real backend / API integration:** `services/api.ts` is just a thin `fetch` wrapper right now. Auth doesn't validate credentials against a server, and assignments come from `data/data.json`.
 - **Android input dialog for "Edit name":** `Alert.prompt` works nicely on iOS, but React Native doesn't support `Alert.prompt` natively on Android.
 - **Offline sync queue:** If a driver changes a trip status in a dead zone (tunnel, rural highway), there isn't a retry queue yet to sync that update once connectivity comes back.
 - **Push notifications & live GPS/map view:** Drivers only see static stop names and times right now—no turn-by-turn deep links to Apple/Google Maps or alerts when dispatch updates a route.
@@ -47,3 +46,5 @@ Make sure you have Node.js installed and either Xcode (for iOS Simulator), Andro
 3. **Add dot indicators on the calendar:** `HorizontalCalendarPicker` already supports a `markedDates` prop—I'd pass the dates from `data.assignments` into it so drivers can immediately see which days of the week have scheduled runs.
 4. **Map deep-linking on stops:** Make each stop in the itinerary tappable to open the address directly in Google Maps / Apple Maps.
 5. **Add unit & component tests:** Add Jest + React Native Testing Library coverage for the date math in `utils/calendar.ts`, login validation, and itinerary expansion.
+6. **Add a real-time map:** Show each bus's live location, route, and estimated arrival times, similar to the trip tracking experience in Uber.
+7. **Build an Uber- or Bolt-style experience for buses:** Let passengers find and book bus rides, track their bus, and receive trip updates, while drivers manage their assigned trips in the app.
